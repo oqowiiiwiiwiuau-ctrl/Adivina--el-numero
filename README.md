@@ -8,7 +8,7 @@
 
 ## 📖 ¿Qué es este juego?
 
-Un juego simple y divertido donde **la computadora piensa un número** entre 1 y 100, y **tú tienes que adivinarlo**.  
+Un juego simple y divertido donde **la computadora piensa un número** entre 1 y 10, y **tú tienes que adivinarlo**.  
 Cada vez que intentas, te dirá si tu número es **muy alto, muy bajo, o ¡correcto!**
 
 Fue creado como homenaje a la forma en que **Adrián Paenza** nos enseñó a ver los números: no como enemigos, sino como compañeros de juego.
