@@ -1,0 +1,78 @@
+/* Fuente futurista de Google Fonts (opcional) */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #f0f0f0;
+  font-family: 'Orbitron', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #0ff; /* cian neón */
+  text-shadow: 0 0 10px #0ff;
+  margin-bottom: 20px;
+}
+
+.Intro {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px 25px;
+  border-left: 5px solid #ff00ff;
+  margin-bottom: 30px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.Intro h2 {
+  color: #fff;
+  font-size: 1.2rem;
+  text-shadow: 0 0 5px #ff00ff;
+}
+
+input[type="text"] {
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #00ffff;
+  border-radius: 5px;
+  background-color: #111;
+  color: #0ff;
+  outline: none;
+  margin-right: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #ff00ff;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px #ff00ff;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background: #ff33cc;
+  box-shadow: 0 0 20px #ff00ff, 0 0 10px #ff33cc;
+}
+
+#print {
+  margin-top: 30px;
+  font-size: 1.5rem;
+  color: #0f0;
+  text-shadow: 0 0 5px #0f0;
+}
